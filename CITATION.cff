@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the preprint by Gleb Stepanov when using these materials."
+title: "Recovering the Orientation of the Earth–Moon Pair from Barycentric Acceleration"
+type: dataset
+authors:
+  - family-names: "Stepanov"
+    given-names: "Gleb"
+    affiliation: "XNN LLC"
+    email: "main@xnn.ch"
+version: "2"
+date-released: "2026-12-12"
+url: "https://xnn.ch/research/lunar-orientation/"
+repository-artifact: "https://github.com/XNN-LLC/lunar-orientation"
+keywords:
+  - "celestial mechanics"
+  - "inverse problems"
+  - "Earth–Moon system"
+  - "barycentric acceleration"
+  - "ephemerides"
+preferred-citation:
+  type: report
+  notes: "Preprint v2"
+  title: "Recovering the Orientation of the Earth–Moon Pair from Barycentric Acceleration"
+  authors:
+    - family-names: "Stepanov"
+      given-names: "Gleb"
+      affiliation: "XNN LLC"
+  publisher:
+    name: "XNN LLC"
+  collection-title: "XNN Research Paper"
+  number: "001"
+  version: "2"
+  year: 2026
+  month: 12
+  date-published: "2026-12-12"
+  url: "https://xnn.ch/research/lunar-orientation/"
+
